@@ -1,0 +1,6 @@
+Variante,Recall@20,MRR@20
+Popularité (contrôle),0.010701,0.002441
+SASRec_baseline,0.267621,0.223099
+SASRec_+type,0.266960,0.222595
+SASRec_+time,0.266502,0.226367
+SASRec_+type+time,0.269222,0.228344
